@@ -1,0 +1,6 @@
+/* نسخه‌ی انگلیسی (چپ‌به‌راست) — خودکار ساخته می‌شه */
+html[dir="ltr"] .input-group,html[dir="ltr"] .footer-container,html[dir="ltr"] .page-content h2{text-align:left}
+html[dir="ltr"] .nav-menu a::after{right:auto;left:0}
+html[dir="ltr"] .modal-close{left:auto;right:12px}
+html[dir="ltr"] .back-to-top{left:auto;right:30px}
+@media (max-width:768px){html[dir="ltr"] .back-to-top{right:20px}}
