@@ -4,10 +4,6 @@ A bilingual (Persian + English) personal portfolio website for **Seyed Mahdi Ala
 
 🌐 **Live website:** [sm-aa.ir](https://sm-aa.ir) (Persian) · [sm-aa.ir/en](https://sm-aa.ir/en/) (English)
 
-<!-- بعد از آپلود عکس پیش‌نمایش، علامت‌های <!-- و --> دور خط پایین رو پاک کن
-![Preview](imag/preview.png)
--->
-
 ## About
 
 The site has a dark, luxury look: black background, gold accents and the Vazirmatn font. The Persian version is right-to-left (RTL) and the English version is left-to-right (LTR). It is built from scratch with plain HTML, CSS and JavaScript, with no frameworks.
