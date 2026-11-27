@@ -59,6 +59,6 @@ No build step or installation is needed.
 ## Contact
 
 - Website: [sm-aa.ir](https://sm-aa.ir)
-- Instagram: [S.mahdi.aa](https://instagram.com/S.mahdi.aa)
+- Instagram: [S.mahdi.aa](https://instagram.com/s.m.aa2210)
 - Telegram: [Shabah110](https://t.me/Shabah110)
 - GitHub: [shabah313](https://github.com/shabah313)
