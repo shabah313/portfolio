@@ -6,6 +6,7 @@ A bilingual (Persian + English) personal portfolio website for **Seyed Mahdi Ala
 
 ## About
 
+![Portfolio screenshot](imag/screenshot.png)
 The site has a dark, luxury look: black background, gold accents and the Vazirmatn font. The Persian version is right-to-left (RTL) and the English version is left-to-right (LTR). It is built from scratch with plain HTML, CSS and JavaScript, with no frameworks.
 
 ## Sections
