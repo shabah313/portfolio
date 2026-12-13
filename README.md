@@ -5,7 +5,6 @@ A bilingual (Persian + English) personal portfolio website for **Seyed Mahdi Ala
 🌐 **Live website:** [sm-aa.ir](https://sm-aa.ir) (Persian) · [sm-aa.ir/en](https://sm-aa.ir/en/) (English)
 
 ## About
-<<<<<<< HEAD
 ![Portfolio screenshot](imag/screenshot.png)
 =======
 >>>>>>> 36a4098a89db74cd1162e6c57ed8decb2e2181ef
